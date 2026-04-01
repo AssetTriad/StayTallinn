@@ -1,29 +1,30 @@
 <!DOCTYPE html>
 <html lang="en">
   <head>
-    <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>Stay Tallinn — Boutique Airbnb in Tallinn, Estonia</title>
     <meta
       name="description"
-      content="Stay Tallinn — a cozy, modern Airbnb in the heart of Tallinn. Clean design, fast Wi‑Fi, self check‑in. Photos coming soon — book via Airbnb."
-    />
-    <link rel="icon" href="./favicon.svg" type="image/svg+xml" />
-    <link rel="preload" href="./styles.css" as="style" />
-    <link rel="stylesheet" href="./styles.css" />
-    <meta property="og:title" content="Stay Tallinn — Boutique Airbnb in Tallinn, Estonia" />
-    <meta property="og:description" content="A cozy, modern Airbnb in Tallinn. Photos coming soon — book via Airbnb." />
-    <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://assettriad.github.io/StayTallinn/" />
-    <meta property="og:image" content="https://assettriad.github.io/StayTallinn/images/placeholder-hero.svg" />
-    <meta name="twitter:card" content="summary_large_image" />
+      content="Stay Tallinn — a cozy, modern Airbnb in the heart of Tallinn. Clean design, fast Wi‑Fi, self check‑in. Book via Airbnb."
+    >
+    <link rel="icon" href="./favicon.svg" type="image/svg+xml">
+    <link rel="preload" href="./images/tallinn-old-town-hero.jpg" as="image">
+    <link rel="preload" href="./styles.css" as="style">
+    <link rel="stylesheet" href="./styles.css">
+    <meta property="og:title" content="Stay Tallinn — Boutique Airbnb in Tallinn, Estonia">
+    <meta property="og:description" content="A cozy, modern Airbnb in Tallinn. Book via Airbnb.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://assettriad.github.io/StayTallinn/">
+    <meta property="og:image" content="https://assettriad.github.io/StayTallinn/images/tallinn-old-town-hero.jpg">
+    <meta name="twitter:card" content="summary_large_image">
     <script type="application/ld+json">
       {
         "@context": "https://schema.org",
         "@type": "LodgingBusiness",
         "name": "Stay Tallinn",
         "url": "https://assettriad.github.io/StayTallinn/",
-        "image": "https://assettriad.github.io/StayTallinn/images/placeholder-hero.svg",
+        "image": "https://assettriad.github.io/StayTallinn/images/tallinn-old-town-hero.jpg",
         "address": {
           "@type": "PostalAddress",
           "addressLocality": "Tallinn",
@@ -41,35 +42,30 @@
     <header class="site-header">
       <div class="container">
         <div class="brand">
-          <img src="./favicon.svg" alt="" class="brand-mark" />
+          <img src="./favicon.svg" alt="" class="brand-mark" width="28" height="28">
           <span class="brand-name">Stay Tallinn</span>
         </div>
-        <nav class="nav">
+        <nav class="nav" aria-label="Primary">
           <a href="#about">About</a>
           <a href="#gallery">Gallery</a>
           <a href="#location">Location</a>
           <a href="#faq">FAQ</a>
-          <a class="btn btn-primary" target="_blank" rel="noopener" href="https://www.airbnb.com/rooms/1512353253846751841">Book on Airbnb</a>
+          <a class="btn btn-primary" target="_blank" rel="noopener noreferrer" href="https://www.airbnb.com/rooms/1512353253846751841">Book now</a>
         </nav>
       </div>
     </header>
 
     <main id="main">
-      <section class="hero">
+      <section class="hero" aria-labelledby="hero-heading">
         <div class="container hero-inner">
-          <div class="hero-copy">
-            <h1>Stay Tallinn</h1>
-            <p class="lede">
-              A cozy, modern Airbnb in beautiful Tallinn. Thoughtful design, reliable Wi‑Fi, and an easy self check‑in.
-              Perfect for a city break or work-from-anywhere stay.
-            </p>
-            <div class="cta-row">
-              <a class="btn btn-primary btn-lg" target="_blank" rel="noopener" href="https://www.airbnb.com/rooms/1512353253846751841">View listing on Airbnb</a>
-              <a class="btn btn-ghost btn-lg" href="#gallery">Photos (coming soon)</a>
-            </div>
-          </div>
-          <div class="hero-media">
-            <img class="responsive" src="./images/placeholder-hero.svg" alt="Photos of Stay Tallinn are coming soon" />
+          <p class="hero-eyebrow">Tallinn Old Town &amp; beyond</p>
+          <h1 id="hero-heading">Feel like a local</h1>
+          <p class="lede">
+            A calm, modern apartment steps from Estonia’s storybook streets. Thoughtful design, reliable Wi‑Fi, and easy self check‑in — your base for exploring the capital.
+          </p>
+          <div class="cta-row">
+            <a class="btn btn-primary btn-lg" target="_blank" rel="noopener noreferrer" href="https://www.airbnb.com/rooms/1512353253846751841">Book on Airbnb</a>
+            <a class="btn btn-ghost btn-lg" href="#gallery">Photos (coming soon)</a>
           </div>
         </div>
       </section>
@@ -102,7 +98,7 @@
                 <li>Clear, simple house rules</li>
                 <li>Great for short or longer stays</li>
               </ul>
-              <a class="btn btn-primary" target="_blank" rel="noopener" href="https://www.airbnb.com/rooms/1512353253846751841">Check dates on Airbnb</a>
+              <a class="btn btn-primary" target="_blank" rel="noopener noreferrer" href="https://www.airbnb.com/rooms/1512353253846751841">Check dates on Airbnb</a>
             </div>
           </div>
         </div>
@@ -114,19 +110,19 @@
           <p class="muted">Photos are on the way — we’ll upload the full set soon.</p>
           <div class="gallery">
             <figure class="gallery-item">
-              <img src="./images/placeholder-photo.svg" alt="Photo coming soon" />
+              <img src="./images/placeholder-photo.svg" alt="Photo coming soon" width="400" height="180">
               <figcaption>Living area</figcaption>
             </figure>
             <figure class="gallery-item">
-              <img src="./images/placeholder-photo.svg" alt="Photo coming soon" />
+              <img src="./images/placeholder-photo.svg" alt="Photo coming soon" width="400" height="180">
               <figcaption>Bedroom</figcaption>
             </figure>
             <figure class="gallery-item">
-              <img src="./images/placeholder-photo.svg" alt="Photo coming soon" />
+              <img src="./images/placeholder-photo.svg" alt="Photo coming soon" width="400" height="180">
               <figcaption>Kitchenette</figcaption>
             </figure>
             <figure class="gallery-item">
-              <img src="./images/placeholder-photo.svg" alt="Photo coming soon" />
+              <img src="./images/placeholder-photo.svg" alt="Photo coming soon" width="400" height="180">
               <figcaption>Bathroom</figcaption>
             </figure>
           </div>
@@ -145,14 +141,13 @@
               <iframe
                 title="Tallinn on OpenStreetMap"
                 src="https://www.openstreetmap.org/export/embed.html?bbox=24.700%2C59.41%2C24.86%2C59.48&amp;layer=mapnik&amp;marker=59.437%2C24.753"
-                style="border:0"
                 loading="lazy"
-                referrerpolicy="no-referrer-when-downgrade"
+                referrerpolicy="strict-origin-when-cross-origin"
               ></iframe>
             </div>
             <p>
               Explore on map:
-              <a target="_blank" rel="noopener" href="https://www.openstreetmap.org/#map=12/59.437/24.753">OpenStreetMap</a>
+              <a target="_blank" rel="noopener noreferrer" href="https://www.openstreetmap.org/#map=12/59.437/24.753">OpenStreetMap</a>
             </p>
           </div>
           <div>
@@ -163,7 +158,7 @@
                 <li>Short rideshare trips around the city</li>
                 <li>Walkable to many attractions</li>
               </ul>
-              <a class="btn btn-ghost" target="_blank" rel="noopener" href="https://www.airbnb.com/rooms/1512353253846751841">See neighborhood details</a>
+              <a class="btn btn-primary" target="_blank" rel="noopener noreferrer" href="https://www.airbnb.com/rooms/1512353253846751841">See neighborhood details</a>
             </div>
           </div>
         </div>
@@ -191,11 +186,11 @@
     <footer class="site-footer">
       <div class="container footer-inner">
         <div class="footer-brand">
-          <img src="./favicon.svg" alt="" class="brand-mark small" />
+          <img src="./favicon.svg" alt="" class="brand-mark small" width="22" height="22">
           <span>Stay Tallinn</span>
         </div>
         <div class="footer-links">
-          <a target="_blank" rel="noopener" href="https://www.airbnb.com/rooms/1512353253846751841">Airbnb</a>
+          <a target="_blank" rel="noopener noreferrer" href="https://www.airbnb.com/rooms/1512353253846751841">Airbnb</a>
           <a href="#about">About</a>
           <a href="#location">Location</a>
           <a href="./sitemap.xml">Sitemap</a>
@@ -204,9 +199,15 @@
           <span>&copy; <span id="year"></span> Stay Tallinn</span>
         </div>
       </div>
+      <div class="container footer-credit">
+        <p class="muted small">
+          Hero image: Tallinn — photo by
+          <a target="_blank" rel="noopener noreferrer" href="https://unsplash.com/photos/pEFRGvCmfoY">Maria Bobrova</a>
+          on Unsplash.
+        </p>
+      </div>
     </footer>
 
     <script src="./script.js" defer></script>
   </body>
 </html>
-
