@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800" fill="none">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#4f8ef7" stop-opacity="0.35"/>
+      <stop offset="1" stop-color="#0f0f12" stop-opacity="0.0"/>
+    </linearGradient>
+    <pattern id="p" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M0 39.5 H40" stroke="#ffffff" stroke-opacity="0.06"/>
+      <path d="M39.5 0 V40" stroke="#ffffff" stroke-opacity="0.06"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="800" fill="#15161a"/>
+  <rect width="1200" height="800" fill="url(#g)"/>
+  <rect width="1200" height="800" fill="url(#p)"/>
+  <g stroke="#2a2e37" stroke-width="2" fill="#1b1d23">
+    <rect x="80" y="140" width="1040" height="520" rx="18"/>
+    <circle cx="340" cy="360" r="80" fill="#15161a"/>
+    <path d="M880 500 L720 340 L560 500 Z" fill="#15161a"/>
+  </g>
+  <g font-family="ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial" font-size="36" fill="#a7adba" text-anchor="middle">
+    <text x="600" y="108">Photo coming soon</text>
+  </g>
+</svg>
+

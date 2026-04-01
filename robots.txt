@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://staytallinn.github.io/sitemap.xml
+

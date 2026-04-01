@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800" fill="none">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#2f6bf2" stop-opacity="0.35"/>
+      <stop offset="1" stop-color="#0f0f12" stop-opacity="0.0"/>
+    </linearGradient>
+    <pattern id="p" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M0 39.5 H40" stroke="#ffffff" stroke-opacity="0.06"/>
+      <path d="M39.5 0 V40" stroke="#ffffff" stroke-opacity="0.06"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="800" fill="#15161a"/>
+  <rect width="1200" height="800" fill="url(#g)"/>
+  <rect width="1200" height="800" fill="url(#p)"/>
+  <g fill="#e7e9ee" fill-opacity="0.85">
+    <rect x="160" y="160" width="440" height="300" rx="14" fill="#1b1d23" stroke="#2a2e37"/>
+    <rect x="600" y="160" width="440" height="300" rx="14" fill="#1b1d23" stroke="#2a2e37"/>
+    <rect x="160" y="480" width="280" height="160" rx="12" fill="#1b1d23" stroke="#2a2e37"/>
+    <rect x="452" y="480" width="280" height="160" rx="12" fill="#1b1d23" stroke="#2a2e37"/>
+    <rect x="744" y="480" width="296" height="160" rx="12" fill="#1b1d23" stroke="#2a2e37"/>
+  </g>
+  <g font-family="ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial" font-size="42" fill="#a7adba" text-anchor="middle">
+    <text x="600" y="96">Stay Tallinn — Photos coming soon</text>
+  </g>
+</svg>
+
